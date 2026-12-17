@@ -1,0 +1,1 @@
+{"name":"web-dev-lab-3-and-4","version":"1.0.0","private":true,"scripts":{"build":"tsc --project tsconfig.json","typecheck":"tsc --noEmit --project tsconfig.json"},"devDependencies":{"typescript":"^5.7.3"}}
